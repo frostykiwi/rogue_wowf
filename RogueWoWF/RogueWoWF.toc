@@ -1,0 +1,13 @@
+## Interface: 11200
+## Title: RogueWoWF - Exploring the Dungeons of Doom
+## Notes: Full port of Rogue 5.4.4 for World of Warcraft Forever. Type /rogue to play!
+## Author: frostykiwi/rogue_wowf (Original by Toy, Arnold, Wichman)
+## Version: 5.4.4-wowf
+## SavedVariables: RogueWoWFDB
+## SavedVariablesPerCharacter: RogueWoWFCharDB
+
+RogueWoWF_Data.lua
+RogueWoWF_Dungeon.lua
+RogueWoWF_Combat.lua
+RogueWoWF_Items.lua
+RogueWoWF_UI.lua
